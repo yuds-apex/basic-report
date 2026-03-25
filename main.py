@@ -1,5 +1,7 @@
 from pathlib import Path
-from app import create_app
+from app import create_app  #import Flask app factory from app package + init method "create_app"
+
+#business logic
 from services.report_service import (
     load_data,
     generate_csv_report,
@@ -7,6 +9,7 @@ from services.report_service import (
     generate_pdf_report
 )
 
+#create Flask app
 app = create_app()
 
 if __name__ == "__main__":
@@ -22,4 +25,5 @@ if __name__ == "__main__":
     generate_html_report(data, output_dir / "report.html")
     generate_pdf_report(data, output_dir / "report.pdf")
 
+    #start API server
     app.run(debug=True)

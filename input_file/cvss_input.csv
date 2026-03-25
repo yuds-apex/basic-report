@@ -1,0 +1,4 @@
+id,asset,hostname,cvss_score,description
+1,server1,backend.company.com,9.5,RCE vulnerability
+2,server2,auth.company.com,6.5,Outdated library
+3,server1,backend.company.com,8.2,SQL injection

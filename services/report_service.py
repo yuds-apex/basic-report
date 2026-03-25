@@ -50,7 +50,8 @@ def generate_html_report(data, output_file):
         f.write(html)
 
 def generate_pdf_report(data, output_file):
-    doc = SimpleDocTemplate(output_file, pagesize=letter)
+    #ReportLab expects string, not Path object, convert to string path
+    doc = SimpleDocTemplate(str(output_file), pagesize=letter)
 
     table_data = [["ID", "Asset", "Score", "Severity", "Description"]]
     for row in data:
